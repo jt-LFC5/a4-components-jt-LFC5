@@ -6,8 +6,6 @@
   "scripts": {
     "dev": "vite",
     "build": "cd client && npm install && npm run build",
-    "lint": "oxlint",
-    "preview": "vite preview",
     "start": "node server.js"
   },
   "dependencies": {
